@@ -1,0 +1,157 @@
+{% extends 'base.html' %}
+{% load static %}
+ {% block home %}
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="{% url 'index'%}">All-in-One Mart</a>
+    <a class="btn btn-outline-primary" href="{% url 'cart'%}"><i class="bi bi-cart3"></i> Cart <span id="cartCount3" class="badge bg-danger ms-1">0</span></a>
+  </div>
+</nav>
+
+<main class="py-5">
+  <div class="container">
+    <div class="slider1">
+      <div>
+        <h2 id="categoryTitle">Category</h2>
+        <small class="text-muted" id="categorySubtitle">Items in this category</small>
+      </div>
+      <div><a class="btn btn-outline-secondary" href="{% url 'all_items'%}">All products</a></div>
+    </div>
+    
+    <!-- Categories Section -->
+    <div class="container my-5">
+        <h2 class="title">Shop by Categories</h2>
+    
+        <div class="row g-4">
+    
+            <!-- Grocery -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Grocery' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image\Grocery-Store.jpg' %}"class="category-img" alt="">
+                    <div class="cat-title">Grocery</div>
+                </div>
+                </a>
+            </div>
+    
+            <!-- Electronics -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Electronics' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/electronics-store.webp'%}" class="category-img" alt="">
+                    <div class="cat-title">Electronics</div>
+                </div>
+                </a>
+            </div>
+    
+            <!-- Fashion -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Fashion' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/fasion_store.jpg'%}" class="category-img" alt="">
+                    <div class="cat-title">Fashion</div>
+                </div>
+                </a>
+            </div>
+    
+            <!-- kitchen -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Kitchen' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/home_appliances.jpg'%}" class="category-img" alt="">
+                    <div class="cat-title">Home Appliances</div>
+                </div>
+                </a>
+            </div>
+    
+            <!-- Beauty -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Beauty_&_Care' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/beauty_store.webp'%}" class="category-img" alt="">
+                    <div class="cat-title">Beauty & Care</div>
+                </div>
+                </a>
+            </div>
+    
+            <!-- Toys -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Toys' %}">
+                    <div class="card category-card">
+                    <img src="{% static 'Image/toy_store.jpg'%}" class="category-img" alt="">
+                    <div class="cat-title">Toys shop</div>
+                </div>
+                </a>
+            </div>
+    
+            <!-- GYM -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Gym_instrument' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/gym equipment.avif'%}" class="category-img" alt="">
+                    <div class="cat-title">Gym Instrument </div>
+                </div>
+                </a>
+            </div>
+    
+            <!-- foot_wear -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Foot_wear' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/footwear.jpg'%}" class="category-img" alt="">
+                    <div class="cat-title">Foot wear</div>
+                </div>
+                </a>
+            </div>
+        <!-- Medicine -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Medical' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/toy_store.jpg'%}" class="category-img" alt="">
+                    <div class="cat-title">Medical store</div>
+                </div>
+                </a>
+            </div>
+                <!-- Bakery shop -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Bakery' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/bakery.jpg'%}" class="category-img" alt="">
+                    <div class="cat-title">Bakery Shop</div>
+                </div>
+                </a>
+            </div>
+                <!-- flower -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Flowers' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/flowers.jpg'%}" class="category-img" alt="">
+                    <div class="cat-title">flowers Shop</div>
+                </div>
+                </a>
+            </div>
+                <!-- Decore -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Decore' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/home_decore.jfif'%}" class="category-img" alt="">
+                    <div class="cat-title">Decore Shop</div>
+                </div>
+                </a>
+            </div>
+                <!-- ferniture -->
+            <div class="col-md-3">
+                <a href="{% url 'store' category='Furniture' %}">
+                <div class="card category-card">
+                    <img src="{% static 'Image/furniture.jfif'%}" class="category-img" alt="">
+                    <div class="cat-title">Furniture Shop</div>
+                </div>
+                </a>
+            </div>
+
+        </div>
+    </div>
+    
+
+
+ {% endblock %}

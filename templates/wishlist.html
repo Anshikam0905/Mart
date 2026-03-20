@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Wishlist ❤️</h2>
+
+{% if products %}
+  {% for product in products %}
+    <h5>{{ product.name }}</h5>
+    <p>₹{{ product.price }}</p>
+  {% endfor %}
+{% else %}
+  <p>Your wishlist is empty</p>
+{% endif %}
+
+
+{% endblock %}

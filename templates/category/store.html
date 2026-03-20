@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block home %}
+<h1 class="title text-center my-4">
+  {{ products.0.category.name }} Store 
+</h1>
+{% for product in products %}
+
+<div class="container">
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="{{ product.picture.url }}" class="card-img-top" alt="{{ product.name }}">
+
+        <div class="card-body d-flex flex-column">
+          
+          <h5 class="card-title">{{ product.name }}</h5>
+          <p class="card-text">{{ product.details }}</p>
+          
+          <div class="mt-auto">
+            <p class="card-text fw-bold">Rs: {{ product.price }}</p>
+            <a href="{% url 'add_to_wishlist' product.id %}"
+              class="btn btn-outline-danger">
+              ❤️ Add to Wishlist
+            </a>
+            <button class="btn btn-primary w-100 addToCartBtn"
+            data-id="{{ product.id }}">
+            Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+
+  </div>
+</div>
+{% endblock %}

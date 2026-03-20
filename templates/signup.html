@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block home %}
+    <h2>REGISTRATION FORM</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit"> submit</button>
+    </form>
+    <a href="{% url 'login' %}">Already have account</a>
+{% endblock %}
